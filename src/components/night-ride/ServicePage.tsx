@@ -61,7 +61,10 @@ export type ServicePageData = {
   blocks: ServiceBlock[];
   results?: ServiceResult[];
   resultsLede?: string;
-  steps?: { eyebrow: string; heading: ReactNode; lede: string; items: ServiceStep[] };
+  /** the "what happens, and when" row; defaults to the homepage timeline. Pass false to leave it off. */
+  steps?: { eyebrow: string; heading: ReactNode; lede: string; items: ServiceStep[] } | false;
+  /** line beside the videos heading */
+  videosLede?: string;
   /** one line of real prices, with a link to the full price list */
   pricing?: { line: string; note?: string };
   faqs?: ServiceFaq[];
@@ -111,7 +114,7 @@ function Block({ block }: { block: ServiceBlock }) {
 
 export default function ServicePage({ data, children }: { data: ServicePageData; children?: ReactNode }) {
   const [first, ...rest] = data.blocks;
-  const steps = data.steps ?? {
+  const steps = data.steps === false ? null : data.steps ?? {
     eyebrow: "How it works",
     heading: <>What happens,<br /><span className="grad">and when.</span></>,
     lede: "Your part is small. We do the work, and we show you what it brings in.",
@@ -182,7 +185,7 @@ export default function ServicePage({ data, children }: { data: ServicePageData;
                   <span className="eyebrow"><Star />In their words</span>
                   <h2 className="h-display h2">Hear it from<br /><span className="grad">{data.videos.length > 1 ? "our clients." : "a client."}</span></h2>
                 </div>
-                <p className="lede">Clients on camera, talking about what changed after we built their site.</p>
+                <p className="lede">{data.videosLede ?? "Clients on camera, talking about what changed after we built their site."}</p>
               </div>
               <div className="vrows">
                 {data.videos.map((v) => (
@@ -277,6 +280,7 @@ export default function ServicePage({ data, children }: { data: ServicePageData;
         {rest.map((b) => <Block key={b.eyebrow} block={b} />)}
 
         {/* WHAT HAPPENS, AND WHEN */}
+        {steps ? (
         <section id="how">
           <div className="wrap">
             <div className="head">
@@ -298,6 +302,7 @@ export default function ServicePage({ data, children }: { data: ServicePageData;
             </div>
           </div>
         </section>
+        ) : null}
 
         {children}
 

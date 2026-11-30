@@ -1,5 +1,7 @@
+import type { ReactNode } from "react";
 import ServicePage, { type ServicePageData } from "@/components/night-ride/ServicePage";
-import { RESULT_HARMONIC, RESULT_JBJ } from "@/components/night-ride/service-content";
+import type { ClientVideo } from "@/components/night-ride/home-content";
+import { RESULT_HARMONIC, RESULT_JBJ, type ServiceResult } from "@/components/night-ride/service-content";
 
 /**
  * Adapter for the simpler service pages (/ppc, /social-media-ads, /local-seo, /national-seo,
@@ -35,6 +37,20 @@ export type ServiceData = {
     pricing?: string;
     /** this page's own faint hero background (every page gets its own; the loft is the fallback) */
     heroImage?: { src: string; position?: string };
+    /** result cards; defaults to JBJ and Harmonic. Pass [] on a page those results do not fit. */
+    results?: ServiceResult[];
+    /** client testimonial videos, shown under the review lines */
+    videos?: ClientVideo[];
+    /** shows the six-site work grid under this heading */
+    work?: { heading: ReactNode; lede: string };
+    /** shows the Google reviews marquee above the FAQ */
+    reviews?: boolean;
+    /** second hero button; defaults to "See results" */
+    secondary?: { label: string; href: string };
+    /** line beside the videos heading */
+    videosLede?: string;
+    /** leave off the homepage "what happens, and when" row where it does not fit the service */
+    hideSteps?: boolean;
 };
 
 const slugOf = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "");
@@ -47,8 +63,13 @@ export default function ServiceClient({ data }: { data: ServiceData }) {
         titleHighlight: data.titleHighlight,
         subhead: data.subhead,
         pills: data.marquee,
-        secondary: { label: "See results", href: "#results" },
+        secondary: data.secondary ?? { label: "See results", href: "#results" },
         heroImage: data.heroImage,
+        videos: data.videos,
+        videosLede: data.videosLede,
+        steps: data.hideSteps ? false : undefined,
+        work: data.work,
+        reviews: data.reviews,
         blocks: [
             {
                 id: "included",
@@ -57,7 +78,7 @@ export default function ServiceClient({ data }: { data: ServiceData }) {
                 items: data.features,
             },
         ],
-        results: [RESULT_JBJ, RESULT_HARMONIC],
+        results: data.results ?? [RESULT_JBJ, RESULT_HARMONIC],
         pricing: data.pricing ? { line: data.pricing } : undefined,
         faqs: data.faqs,
         ctaHeadline: data.ctaHeadline,

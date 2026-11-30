@@ -1,43 +1,51 @@
 import type { Metadata } from "next";
 import ServiceClient, { type ServiceData } from "@/components/ServiceClient";
+import { VIDEO_SHANA, VIDEO_VICTOR } from "@/components/night-ride/home-content";
 import { breadcrumb, graph, serviceSchema } from "@/lib/seo";
 
 export const metadata: Metadata = {
     title: "Video, Photography & Graphic Design for Businesses",
     description:
-        "Scroll-stopping video, photography, and graphic design for businesses across the Southeast. On-site shoots at your business, facility, or job site. Tell your story, build your brand.",
+        "Video, photography and graphic design for businesses across the Southeast. We shoot on site at your business, facility or job site.",
     alternates: { canonical: "/media-creation" },
     openGraph: {
         title: "Video, Photography & Graphic Design for Businesses | Creative Cowboys",
-        description: "Professional video production, business photography, and graphic design — shot on location.",
+        description: "Video production, business photography and graphic design, shot on location.",
     },
 };
 
 const faqs = [
-    { q: "What kind of content do you produce?", a: "Brand videos, testimonials, product and team photography, graphic design for ads and print, and short-form social content for Reels, TikTok, and YouTube Shorts — all built to match your brand." },
-    { q: "How does the production process work?", a: "Discovery call → creative brief → production day(s) → editing and delivery → integration into your content calendar. Simple, professional, and fast." },
-    { q: "Do you shoot on location in West Georgia?", a: "Yes. We're based in Villa Rica and shoot on-site at your business, facility, or job site across West Georgia so the content actually looks like you." },
+    { q: "What kind of content do you produce?", a: "Brand videos, testimonials, product and team photography, graphic design for ads and print, and short videos for Reels, TikTok and YouTube Shorts. All of it is made to match your brand." },
+    { q: "How does the production process work?", a: "It starts with a discovery call and a creative brief. Then we shoot, edit and deliver the files, and help you fit them into your posting schedule." },
+    { q: "Do you shoot on location in West Georgia?", a: "Yes. We are based in Villa Rica and shoot on site at your business, facility or job site across West Georgia, so the content looks like you." },
 ];
 
 const data: ServiceData = {
     eyebrow: "Video · Photo · Design",
-    titleLead: "CONTENT THAT",
-    titleHighlight: "TELLS YOUR STORY.",
+    titleLead: "Content that",
+    titleHighlight: "tells your story.",
     subhead:
-        "Scroll-stopping video, photography, and graphic design for West Georgia businesses. Real footage of your team, your work, and your business — the local proof that turns lookers into buyers.",
-    featuresHeading: "WHAT WE CREATE.",
+        "Video, photography and graphic design for businesses across the Southeast. We film your team, your work and your place of business, so customers see who they would be hiring.",
+    featuresHeading: "What we create.",
     features: [
-        { label: "Business Video Production", desc: "Brand videos, testimonials, product showcases, and explainer videos that tell your story and build trust with potential customers." },
-        { label: "Professional Photography", desc: "High-quality photos of your team, facility, products, and work that make your business look polished across every platform." },
-        { label: "Graphic Design for Marketing", desc: "Print and digital design for ads, brochures, signage, presentations, and brand materials — all consistent with your brand identity." },
-        { label: "Social Media Content", desc: "Custom content sized and optimized for Instagram, Facebook, TikTok, and LinkedIn — ready to publish and built to perform." },
-        { label: "Reels & Short-Form Video", desc: "Short-form video for Instagram Reels, TikTok, and YouTube Shorts — the highest-reach, lowest-cost content format available." },
-        { label: "A Simple Production Process", desc: "Discovery call → creative brief → production day(s) → editing and delivery → content calendar integration. Professional and fast." },
+        { label: "Business video", desc: "Brand videos, testimonials, product showcases and explainers that tell your story and build trust with new customers." },
+        { label: "Photography", desc: "Photos of your team, your facility, your products and your work, ready for your website, your Google profile and your ads." },
+        { label: "Graphic design", desc: "Print and digital design for ads, brochures, signs, presentations and brand materials, all matched to your brand." },
+        { label: "Social media content", desc: "Content sized for Instagram, Facebook, TikTok and LinkedIn, ready to publish." },
+        { label: "Reels and short video", desc: "Short videos for Instagram Reels, TikTok and YouTube Shorts, cut from your shoot." },
+        { label: "How a shoot works", desc: "A discovery call, a creative brief, the shoot, then editing and delivery. We also help you plan when to post it." },
     ],
-    marquee: ["VIDEO", "PHOTOGRAPHY", "GRAPHIC DESIGN", "REELS", "REAL FOOTAGE", "WEST GEORGIA"],
+    marquee: ["Video", "Photography", "Graphic design", "Reels", "On location", "Villa Rica, GA"],
     faqs,
-    ctaHeadline: "LET'S MAKE SOMETHING WORTH WATCHING.",
-    ctaSub: "Free consultation — tell us what you're building and we'll map the content that sells it.",
+    ctaHeadline: "Let's make something worth watching.",
+    ctaSub: "Free consultation. Tell us what you sell and we will plan the content that helps sell it.",
+    heroImage: { src: "/night-ride/hero/media-creation.jpg", position: "92% 45%" },
+    results: [],
+    videos: [VIDEO_VICTOR, VIDEO_SHANA],
+    videosLede: "Two client videos we filmed and edited. They are talking about the websites we built for them.",
+    hideSteps: true,
+    reviews: true,
+    secondary: { label: "Watch client videos", href: "#stories" },
 };
 
 const pageSchema = graph(
@@ -46,7 +54,7 @@ const pageSchema = graph(
         name: "Media Creation",
         serviceType: "Video Production, Photography and Graphic Design",
         description:
-            "Video production, business photography, graphic design, and social media content creation for businesses across the Southeast. Shot on location at your business, facility, or job site.",
+            "Video production, business photography, graphic design and social media content for businesses across the Southeast. Shot on location at your business, facility or job site.",
         path: "/media-creation",
     }),
     {
