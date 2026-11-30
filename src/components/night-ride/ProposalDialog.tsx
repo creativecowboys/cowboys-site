@@ -132,14 +132,14 @@ export default function ProposalDialog({ isOpen, onClose, source }: { isOpen: bo
                 <label>Your name<input ref={first} name="name" type="text" autoComplete="name" required maxLength={100} /></label>
                 <label>Email<input name="email" type="email" autoComplete="email" required maxLength={150} /></label>
                 <label>Phone<input name="phone" type="tel" inputMode="tel" autoComplete="tel" required maxLength={30} /></label>
-                <label>Business name <em>(optional)</em><input name="company" type="text" autoComplete="organization" maxLength={150} /></label>
+                <label><span>Business name <em>(optional)</em></span><input name="company" type="text" autoComplete="organization" maxLength={150} /></label>
                 <label className="full">What do you need?
                   <select name="service" defaultValue="" required>
                     <option value="" disabled>Choose one</option>
                     {SERVICES.map((s) => <option key={s}>{s}</option>)}
                   </select>
                 </label>
-                <label className="full">Anything we should know? <em>(optional)</em><textarea name="message" rows={3} maxLength={4000} /></label>
+                <label className="full"><span>Anything we should know? <em>(optional)</em></span><textarea name="message" rows={3} maxLength={4000} /></label>
                 {/* Honeypot: hidden from people, filled by bots. */}
                 <label className="nr-dialog-hp" aria-hidden="true">Leave this empty<input name="website_url" type="text" tabIndex={-1} autoComplete="off" /></label>
               </div>

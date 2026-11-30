@@ -32,7 +32,7 @@
 .nr-dialog-next ol{list-style:none; counter-reset:nd; margin:12px 0 0; padding:0; display:grid; gap:10px; font-size:14.5px; color:#d8d0cc}
 .nr-dialog-next li{counter-increment:nd; display:flex; gap:10px}
 .nr-dialog-next li::before{content:counter(nd); flex:none; width:22px; height:22px; border-radius:50%; border:1px solid #5a3222; color:var(--orange-hi); font-size:11px; font-weight:600; display:grid; place-items:center; margin-top:1px}
-.nr-dialog-fields{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+.nr-dialog-fields{display:grid; grid-template-columns:1fr 1fr; gap:12px; align-items:end}
 .nr-dialog-fields label{display:flex; flex-direction:column; gap:6px; min-width:0; font-size:12px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:#cfc7c3}
 .nr-dialog-fields label.full{grid-column:1 / -1}
 .nr-dialog-fields em{font-style:normal; font-weight:500; letter-spacing:.04em; text-transform:none; color:var(--dim)}
