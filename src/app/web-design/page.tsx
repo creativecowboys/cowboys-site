@@ -7,7 +7,7 @@ import { breadcrumb, graph, serviceSchema } from "@/lib/seo";
 // The FAQ answers are plain strings so the same text feeds the page and the FAQ schema.
 const faqs = [
   { q: "How much does a website cost?", a: "Custom websites start at $997, one time, and you own the site outright. Hosting, maintenance and updates start at $30 a month. We publish these numbers so you know what to expect before we talk." },
-  { q: "How long does a site take?", a: "Most sites launch in 4 to 6 weeks. Smaller monthly-plan sites can launch in as little as 2 weeks. You get a staging link early and can check progress any time." },
+  { q: "How long does a site take?", a: "Most websites go live within about two weeks. You get a staging link early and can check progress any time." },
   { q: "Do you use templates?", a: "No. Every site is designed around your business, your customers and your goals. Templates are why so many small-business websites look the same and convert poorly." },
   { q: "Who owns the site when we're done?", a: "You do. The domain, the hosting, the files and the design. When the project is done, everything transfers to you. If you ever leave us, you take it all." },
   { q: "Can you redesign my existing site?", a: "Yes. Squarespace, Wix, GoDaddy, WordPress, whatever you have. We audit what is working, keep the search rankings you have built, and rebuild the rest." },
