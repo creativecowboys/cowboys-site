@@ -69,7 +69,7 @@ export default function BlackFridayPage() {
                             </p>
                             <ul className="ticks">
                                 <li><Check /> Built to turn visitors into calls and customers</li>
-                                <li><Check /> One 15-minute call. We design, write and launch it.</li>
+                                <li><Check /> One 30-minute call. We design, write and launch it.</li>
                                 <li><Check /> Month to month. No contract.</li>
                             </ul>
                             <div className="trust">
@@ -200,7 +200,7 @@ export default function BlackFridayPage() {
                                 <span className="eyebrow">What happens, and when</span>
                                 <h2 className="h-display h2">From this form to a <span className="grad">live website</span>.</h2>
                             </div>
-                            <p className="lede">Your part is about a minute now and one 15-minute call. We do the building.</p>
+                            <p className="lede">Your part is about a minute now and one 30-minute call. We do the building.</p>
                         </div>
                         <div className="grid-4">
                             {TIMELINE.map((t, i) => (

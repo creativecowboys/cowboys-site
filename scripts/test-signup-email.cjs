@@ -9,7 +9,7 @@ const ts = require('typescript');
 
 const root = path.join(__dirname, '..');
 const FORM_NAME = 'Black Friday Free Website';
-const BOOKING = 'https://calendly.com/creativecowboys/lets-talk';
+const BOOKING = 'https://calendly.com/dave-creativecowboys/30min';
 
 function harness({ internalError = false, customerError = false, customerThrows = false } = {}) {
   const sent = [], queued = [], mirrored = [], errors = [], cache = new Map();
@@ -61,7 +61,7 @@ function harness({ internalError = false, customerError = false, customerThrows 
   };
 }
 
-const lead = (overrides = {}) => ({ name: 'Jamie Example', email: 'jamie@example.test', source: FORM_NAME, elapsed_ms: 5000, message: 'Interested in a website', ...overrides });
+const lead = (overrides = {}) => ({ name: 'Jamie Example', email: 'jamie@example.test', phone: '(470) 555-0134', source: FORM_NAME, elapsed_ms: 5000, message: 'Interested in a website', ...overrides });
 
 test('genuine offer signup gets internal notification, then branded Howdy booking email and GHL mirror', async () => {
   const h = harness(); const response = await h.post(lead());
