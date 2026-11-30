@@ -69,6 +69,16 @@ export async function POST(request: NextRequest) {
       );
     }
 
+    // Every lead needs a number we can call (Josh, Nov 30 2026). All forms that post here
+    // require it too; this is the backstop.
+    const phoneDigits = typeof phone === "string" ? phone.replace(/\D/g, "") : "";
+    if (phoneDigits.length < 10) {
+      return NextResponse.json(
+        { error: "Required fields missing: a phone number with the area code is required." },
+        { status: 400 }
+      );
+    }
+
     // If it's a proposal modal form, also require service
     const isProposal = source && source.includes("Homepage Popup");
     if (isProposal && (!service || service.trim() === "" || service === "Select a service...")) {

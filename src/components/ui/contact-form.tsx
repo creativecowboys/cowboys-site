@@ -114,8 +114,8 @@ export default function ContactForm() {
             {/* Phone + Company */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                    <label className={labelCls} htmlFor="phone">Phone (optional)</label>
-                    <input id="phone" name="phone" type="tel" placeholder="(555) 555-5555"
+                    <label className={labelCls} htmlFor="phone">Phone *</label>
+                    <input id="phone" name="phone" type="tel" required autoComplete="tel" pattern="(\D*\d){10,}\D*" title="Enter a phone number with the area code" placeholder="(555) 555-5555"
                         value={form.phone} onChange={handleChange} className={inputCls} />
                 </div>
                 <div>

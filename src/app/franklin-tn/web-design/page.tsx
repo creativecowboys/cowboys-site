@@ -1813,12 +1813,14 @@ export default function WebDesignFranklinPage() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div>
                     <label htmlFor="form-phone" className="font-h3-display text-xs tracking-wider text-[#0a0a0a]/70 uppercase block mb-1.5">
-                      Phone Number
+                      Phone Number *
                     </label>
                     <input
                       id="form-phone"
                       name="phone"
                       type="tel"
+                      required
+                      pattern="(\D*\d){10,}\D*" title="Enter a phone number with the area code"
                       placeholder="(615) 555-0199"
                       autoComplete="tel"
                       value={form.phone}
