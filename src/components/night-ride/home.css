@@ -101,7 +101,6 @@
 .nr-home .clip figcaption b{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:-.02em;font-size:18px;line-height:1.15}
 .nr-home .clip figcaption span{font-size:12.5px;color:var(--muted)}
 .nr-home .reel-label{margin-top:28px;min-height:var(--vf-size);align-items:center;display:flex;justify-content:space-between;gap:12px;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#e9e2de}
-.nr-home .reel-label span:last-child{color:var(--dim)}
 .nr-home .head{display:grid;grid-template-columns:1.4fr 1fr;gap:28px 48px;align-items:end;margin-bottom:56px}
 .nr-home .head .h2{margin-top:16px}
 .nr-home .head .lede{justify-self:end}
@@ -134,7 +133,6 @@
 .nr-home .person .vf>.bl,.nr-home .person .vf>.br{bottom:12px}
 .nr-home .person .vf>.tl,.nr-home .person .vf>.bl{left:12px}
 .nr-home .person .vf>.tr,.nr-home .person .vf>.br{right:12px}
-.nr-home .person .stamp{position:absolute;left:46px;bottom:15px;z-index:2;color:#f1e9e5;font-size:11px}
 .nr-home .person figcaption{padding:0 10px;display:flex;flex-direction:column;gap:6px}
 .nr-home .person .h3{font-size:clamp(28px,2.6vw,38px)}
 .nr-home .person p{margin:0;color:var(--muted);font-size:15px}
@@ -233,11 +231,12 @@
 .nr-home .contact dd{margin:2px 0 0;color:#ece6e2}
 .nr-home .socials{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
 .nr-home .socials .pill{font-size:11.5px;letter-spacing:.02em;text-transform:none;padding:6px 11px}
-.nr-home .wordmark{margin-top:64px;font-family:var(--display);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:.8;font-size:min(220px,calc((100vw - 48px) / 5.6));overflow:hidden;padding-bottom:.04em;background:linear-gradient(180deg,#9a8f8a 0%,#3a2a24 70%,rgba(241,90,41,.25) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;user-select:none;white-space:nowrap}
-.nr-home .wordmark .wm-fit{display:inline-block;background:linear-gradient(180deg,#9a8f8a 0%,#3a2a24 70%,rgba(241,90,41,.25) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.nr-home .wordmark .wm-fit>span{background:linear-gradient(160deg,#ff9566 0%,var(--orange) 40%,#3a1508 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nr-home .wordmark{margin-top:clamp(88px,10vw,140px);font-family:var(--display);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:.8;font-size:min(220px,calc((100vw - 48px) / 13));overflow:hidden;padding-bottom:.04em;user-select:none;white-space:nowrap}
+.nr-home .wordmark .wm-fit{display:inline-block;color:#9a8f8a;opacity:.75;-webkit-mask-image:linear-gradient(to top,#000 0%,rgba(0,0,0,.35) 100%);mask-image:linear-gradient(to top,#000 0%,rgba(0,0,0,.35) 100%)}
 .nr-home .legal{margin-top:28px;padding-top:22px;border-top:1px solid #1e1816;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;font-size:13px;color:var(--muted)}
 .nr-home .legal nav{display:flex;flex-wrap:wrap;gap:20px;align-items:center}
+.nr-home .legal .credit{display:inline-flex;align-items:center;gap:10px;white-space:nowrap}
+.nr-home .legal .credit img{height:20px;width:auto;opacity:.85}
 .nr-home .mock-flag{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:70;padding:8px 12px;border-radius:999px;background:#0d0b0a;border:1px solid #3a2a24;font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .nr-home .mock-flag b{color:var(--orange)}
 @media (max-width:1020px){
@@ -257,13 +256,12 @@
 .nr-home .hero-foot,.nr-home .head,.nr-home .results,.nr-home .faq,.nr-home .crew{grid-template-columns:1fr}
 .nr-home .crew-cards{gap:12px}
 .nr-home .person:nth-child(2){margin-top:28px}
-.nr-home .person .stamp{display:none}
 .nr-home .hero-cta{align-items:flex-start}
 .nr-home .head .lede{justify-self:start}
 .nr-home .reel,.nr-home .final{--vf-inset:12px;--vf-size:18px}
 .nr-home .reel{padding:calc(var(--vf-inset) + var(--vf-size) + 26px) 22px calc(var(--vf-inset) + 4px)}
 .nr-home .reel-top{left:calc(var(--vf-inset) + var(--vf-size) + 10px);right:calc(var(--vf-inset) + var(--vf-size) + 10px);justify-content:flex-start}
-.nr-home .reel-top>span:last-child,.nr-home .reel-label>span:last-child{display:none}
+.nr-home .reel-top>span:last-child:not(.rec){display:none}
 .nr-home .reel-label{margin-top:22px;padding-inline:calc(var(--vf-size) - 4px);letter-spacing:.12em;font-size:11px}
 .nr-home .final{padding-inline:22px}
 .nr-home .final .reel-top{left:calc(var(--vf-inset) + var(--vf-size) + 10px);right:calc(var(--vf-inset) + var(--vf-size) + 10px)}

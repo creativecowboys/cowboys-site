@@ -49,7 +49,7 @@ export default function HomeNightRide() {
 
             <div className="reel vf" aria-label="Recent client websites">
               <span className="c tl"></span><span className="c tr"></span><span className="c bl"></span><span className="c br"></span>
-              <div className="reel-top mono"><span className="rec"><i></i><span id="reel-status">STANDBY · HOVER A SITE TO PLAY</span></span><span>33.73°N 84.92°W</span></div>
+              <div className="reel-top mono"><span className="rec"><span id="reel-status">HOVER A SITE TO PLAY</span></span></div>
               <div className="reel-grid">
                 <figure className="clip" tabIndex={0} data-name="Stemma Brewing">
                   <div className="shot"><div className="bar"><i></i><i></i><i></i><span>stemma-brewing.vercel.app</span></div>
@@ -70,7 +70,7 @@ export default function HomeNightRide() {
                   <figcaption><b>LEUCO Tools</b><span>Tooling store · Villa Rica, GA</span></figcaption>
                 </figure>
               </div>
-              <div className="reel-label"><span>Real client sites, recorded live</span><span>Hover to roll the tape</span></div>
+              <div className="reel-label"><span>Real client sites, recorded live</span></div>
             </div>
           </div>
         </section>
@@ -140,6 +140,7 @@ export default function HomeNightRide() {
                   </div>
                   <div className="story-media">
                     <PromoVideo src={v.src} poster={v.poster} title={v.title} length={v.length} wide={!v.upright} />
+                    {v.place && <p className="story-note"><b>{v.who}</b> · {v.place}</p>}
                     {v.note && <p className="story-note">{v.note}</p>}
                   </div>
                   <div className="story-body">
@@ -187,7 +188,7 @@ export default function HomeNightRide() {
             <div className="crew-copy">
               <span className="eyebrow"><svg><use href="#star"/></svg>The crew</span>
               <h2 className="h-display h2">Two cowboys.<br /><span className="grad">No call center.</span></h2>
-              <p className="lede">Creative Cowboys is Josh and Dave, working out of Villa Rica, Georgia. The people you meet on the first call are the people who build your site and run your ads.</p>
+              <p className="lede">Creative Cowboys is Dave and Josh, working out of Villa Rica, Georgia. The people you meet on the first call are the people who build your site and run your ads.</p>
               <div className="crew-facts">
                 <div><span>Based in</span><b>Villa Rica, GA</b></div>
                 <div><span>Client retention</span><b>99%</b></div>
@@ -198,15 +199,13 @@ export default function HomeNightRide() {
             <div className="crew-cards">
               <figure className="card person">
                 <div className="photo vf"><span className="c tl"></span><span className="c tr"></span><span className="c bl"></span><span className="c br"></span>
-                  <Image src="/night-ride/team/josh.jpg" alt="Josh, smiling, in a black Creative Cowboys cap and T-shirt" width={800} height={1000} loading="lazy" />
-                  <span className="stamp mono">NO. 01 · VILLA RICA</span></div>
+                  <Image src="/night-ride/team/josh.jpg" alt="Josh, smiling, in a black Creative Cowboys cap and T-shirt" width={800} height={1000} loading="lazy" /></div>
                 <figcaption><h3 className="h3">Josh</h3><p>Websites, SEO and ads.</p></figcaption>
               </figure>
               <figure className="card person">
                 <div className="photo vf"><span className="c tl"></span><span className="c tr"></span><span className="c bl"></span><span className="c br"></span>
-                  <Image src="/night-ride/team/dave.jpg" alt="Dave, smiling, in a white Creative Cowboys T-shirt" width={800} height={1000} loading="lazy" />
-                  <span className="stamp mono">NO. 02 · VILLA RICA</span></div>
-                <figcaption><h3 className="h3">Dave</h3><p>Clients and strategy.</p></figcaption>
+                  <Image src="/night-ride/team/dave.jpg" alt="Dave, smiling, in a white Creative Cowboys T-shirt" width={800} height={1000} loading="lazy" /></div>
+                <figcaption><h3 className="h3">Dave</h3><p>Websites, clients and strategy.</p></figcaption>
               </figure>
             </div>
           </div>
@@ -341,7 +340,7 @@ export default function HomeNightRide() {
             <div className="final card vf">
               <div className="beam" aria-hidden="true"></div>
               <span className="c tl"></span><span className="c tr"></span><span className="c bl"></span><span className="c br"></span>
-              <div className="reel-top mono"><span className="rec"><i></i>OPEN · MON–FRI 9–5</span><span>VILLA RICA, GA</span></div>
+              <div className="reel-top mono"><span className="rec">OPEN · MON–FRI 9–5</span><span>VILLA RICA, GA</span></div>
               <span className="eyebrow"><svg><use href="#star"/></svg>Saddle up</span>
               <h2 className="h-display h2">Your business deserves to <span className="grad">get found.</span></h2>
               <p className="lede">Tell us about your business. We look at your website, your Google profile and your top competitors, then send back a plan with clear prices.</p>
@@ -349,7 +348,7 @@ export default function HomeNightRide() {
                 <button type="button" className="btn btn-primary" data-proposal="home_final_cta">Get my free proposal <svg><use href="#arr"/></svg></button>
                 <a className="btn btn-ghost" href="tel:+14702437517"><svg><use href="#phone"/></svg>(470) 243-7517</a>
               </div>
-              <div className="trust"><span className="faces"><Image src="/night-ride/team/josh-face.jpg" alt="" width={30} height={30} /><Image src="/night-ride/team/dave-face.jpg" alt="" width={30} height={30} /></span><span>Talk to Josh or Dave, not a call center</span><span className="dotsep"></span><a href="mailto:howdy@creativecowboys.co">howdy@creativecowboys.co</a></div>
+              <div className="trust"><span className="faces"><Image src="/night-ride/team/dave-face.jpg" alt="" width={30} height={30} /><Image src="/night-ride/team/josh-face.jpg" alt="" width={30} height={30} /></span><span>Talk to Dave or Josh, not a call center</span><span className="dotsep"></span><a href="mailto:howdy@creativecowboys.co">howdy@creativecowboys.co</a></div>
             </div>
           </div>
         </section>

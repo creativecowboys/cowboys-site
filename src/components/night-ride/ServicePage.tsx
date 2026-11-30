@@ -362,7 +362,7 @@ export default function ServicePage({ data, children }: { data: ServicePageData;
             <div className="final card vf">
               <div className="beam" aria-hidden="true"></div>
               <span className="c tl"></span><span className="c tr"></span><span className="c bl"></span><span className="c br"></span>
-              <div className="reel-top mono"><span className="rec"><i></i>OPEN · MON–FRI 9–5</span><span>VILLA RICA, GA</span></div>
+              <div className="reel-top mono"><span className="rec">OPEN · MON–FRI 9–5</span><span>VILLA RICA, GA</span></div>
               <span className="eyebrow"><Star />Saddle up</span>
               <h2 className="h-display h2">{data.ctaHeadline}</h2>
               <p className="lede">{data.ctaSub ?? "Tell us about your business. We look at your website, your Google profile and your top competitors, then send back a plan with clear prices."}</p>
