@@ -12,7 +12,7 @@
 
 export const FORM_NAME = "Black Friday Free Website";
 export const BOOK_PATH = "/black-friday/book";
-export const CALENDLY_URL = "https://calendly.com/creativecowboys/lets-talk";
+export const CALENDLY_URL = "https://calendly.com/dave-creativecowboys/30min";
 /** sessionStorage key: carries the visitor's name and email from the form to the calendar. */
 export const LEAD_KEY = "cc_bf_lead";
 
@@ -117,7 +117,7 @@ export const PACKAGES = [
 export const BUILD_TIME = "Most sites go live within about two weeks of the call.";
 export const TIMELINE = [
     { when: "Today", title: "Send the form", body: "Tell us your name, your business and how to reach you.", yours: "About a minute" },
-    { when: "Right after", title: "Book a call", body: "Pick a time on the calendar. We ask about your business and help you choose a package.", yours: "One 15-minute call" },
+    { when: "Right after", title: "Book a call", body: "Pick a time on the calendar. We ask about your business and help you choose a package.", yours: "One 30-minute call" },
     { when: "While we build", title: "We build it", body: "We design the site and write every page. You send your logo and a few photos of your work.", yours: "A logo and a few photos" },
     { when: "Launch", title: "It goes live", body: `You look it over before anyone else sees it. ${BUILD_TIME}`, yours: "One look to approve it" },
 ];
@@ -191,7 +191,7 @@ export const FAQS = [
     },
     {
         q: "What do you need from me?",
-        a: "Your logo if you have one, a few photos of your work, and a 15-minute call. We write the pages and handle the launch.",
+        a: "Your logo if you have one, a few photos of your work, and a 30-minute call. We write the pages and handle the launch.",
     },
     {
         q: "How many spots are there?",

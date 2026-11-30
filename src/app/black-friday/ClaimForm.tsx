@@ -88,7 +88,7 @@ export default function ClaimForm({ phoneDisplay, phoneHref }: { phoneDisplay: s
                 <span>STEP 1 OF 2</span>
             </div>
             <h2 className="h3">Claim your free website</h2>
-            <p className="sub">Tell us where to reach you. Next, you pick a time for a 15-minute call.</p>
+            <p className="sub">Tell us where to reach you. Next, you pick a time for a 30-minute call.</p>
 
             <div className="fields">
                 <div className="field">
@@ -142,7 +142,7 @@ export default function ClaimForm({ phoneDisplay, phoneHref }: { phoneDisplay: s
             <div className="next">
                 <span className="mono">WHAT HAPPENS AFTER YOU CLICK</span>
                 <ol>
-                    <li>You pick a time for a 15-minute call with us.</li>
+                    <li>You pick a time for a 30-minute call with us.</li>
                     <li>We design and write your website.</li>
                     <li>You review it, then we put it live.</li>
                 </ol>
