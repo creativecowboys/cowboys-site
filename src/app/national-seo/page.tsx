@@ -5,71 +5,73 @@ import { breadcrumb, graph, serviceSchema } from "@/lib/seo";
 export const metadata: Metadata = {
     title: "National SEO for Manufacturers & B2B",
     description:
-        "National organic SEO for manufacturers, distributors, and B2B companies selling beyond their zip code. Technical SEO, product and category page strategy, and content that ranks for how buyers actually search.",
+        "National organic SEO for manufacturers, distributors and B2B companies that sell beyond their zip code. Technical SEO, product and category pages, and content that ranks for the way buyers search.",
     alternates: { canonical: "/national-seo" },
     openGraph: {
         title: "National SEO for Manufacturers & B2B | Creative Cowboys",
         description:
-            "For companies whose customers aren't down the street. Technical SEO, category page strategy, and content built for long, specific B2B search.",
+            "For companies whose customers aren't down the street. Technical SEO, category pages and content built for long, specific B2B searches.",
     },
 };
 
 const faqs = [
     {
         q: "How is national SEO different from local SEO?",
-        a: "Local SEO is a proximity game — you're competing to be one of three businesses in a map for people near you. National SEO has no map and no proximity advantage, so it comes down to site architecture, content depth, and links. Different work, different timeline, different measurement.",
+        a: "Local SEO is about distance. You compete to be one of three businesses on a map for people near you. National SEO has no map and no advantage for being close, so it comes down to site structure, content depth and links. The work, the timeline and the reporting are all different.",
     },
     {
-        q: "We're a manufacturer. Does SEO even apply to us?",
-        a: "It applies unusually well. Industrial buyers search in long, specific strings — part numbers, specs, materials, tolerances, applications. Those searches have almost no competition from content built to answer them, which is exactly the gap a well-structured catalog and technical content fills.",
+        q: "We're a manufacturer. Does SEO apply to us?",
+        a: "Yes, and it tends to work well. Industrial buyers search with long, specific terms: part numbers, specs, materials, tolerances and applications. Few sites have content built to answer those searches, so a well-organized catalog and good technical content can rank for them.",
     },
     {
         q: "How long before we see anything?",
-        a: "Longer than local. Technical fixes can show movement in 6–10 weeks, but competitive national terms generally take 6–12 months to establish. Anyone promising a national #1 in 90 days is selling you something.",
+        a: "Longer than local SEO. Technical fixes can show movement in 6 to 10 weeks. Competitive national terms usually take 6 to 12 months. Be wary of anyone who promises a national number one ranking in 90 days.",
     },
     {
         q: "Do you handle sites with thousands of product pages?",
-        a: "Yes — that's a large part of this work. Big catalogs live or die on crawl efficiency, internal linking, category structure, and templating that produces genuinely distinct pages rather than thousands of near-duplicates.",
+        a: "Yes, that is a large part of this work. A big catalog depends on how easily Google can crawl it, its internal links, its category structure, and templates that produce pages different enough from each other to rank.",
     },
 ];
 
 const data: ServiceData = {
     eyebrow: "National & Organic SEO",
-    titleLead: "RANK BEYOND",
-    titleHighlight: "YOUR ZIP CODE.",
+    titleLead: "Rank beyond",
+    titleHighlight: "your zip code.",
     subhead:
-        "Some businesses don't sell to the town they're in. Manufacturers, distributors, and B2B suppliers compete against companies three states away, and the map pack does nothing for them. This is the other kind of SEO — architecture, depth, and authority instead of proximity.",
-    featuresHeading: "HOW WE APPROACH IT.",
+        "Some businesses don't sell to the town they're in. Manufacturers, distributors and B2B suppliers compete with companies three states away, and the map pack does nothing for them. National SEO depends on site structure, content depth and links from other sites.",
+    featuresHeading: "How we approach it.",
     features: [
         {
-            label: "Technical SEO & Site Architecture",
-            desc: "Crawlability, indexation, site speed, internal linking, and URL structure. On a large catalog these aren't housekeeping — they decide which of your pages Google ever bothers to look at.",
+            label: "Technical SEO",
+            desc: "Crawling, indexing, site speed, internal links and URL structure. On a large catalog, these decide which of your pages Google looks at.",
         },
         {
-            label: "Category & Product Page Strategy",
-            desc: "Category pages are usually the biggest untapped asset on a manufacturer's site. We build them into pages that rank on their own instead of acting as pass-through navigation.",
+            label: "Category and product pages",
+            desc: "Category pages are often the most underused pages on a manufacturer's site. We build them out so they rank for the searches buyers make.",
         },
         {
-            label: "Keyword Research for How Buyers Search",
-            desc: "Industrial and B2B search is long, specific, and low-volume per term — part numbers, specs, materials, applications. Hundreds of those terms together outperform any single head keyword.",
+            label: "Buyer keyword research",
+            desc: "Industrial and B2B buyers search with long, specific terms such as part numbers, specs, materials and applications. Each term has low volume, and hundreds of them together can bring more buyers than one broad keyword.",
         },
         {
-            label: "Technical Content That Earns Links",
-            desc: "Spec comparisons, application guides, selection charts, and troubleshooting resources. The content engineers actually reference, which is also the content that attracts links naturally.",
+            label: "Technical content",
+            desc: "Spec comparisons, application guides, selection charts and troubleshooting pages. Engineers use this content, and other sites link to it.",
         },
         {
-            label: "Competitive Gap Analysis",
-            desc: "What your competitors rank for that you don't, where their content is thin, and which of those gaps are realistically winnable given your current authority.",
+            label: "Competitor gap analysis",
+            desc: "We list what your competitors rank for that you don't, where their content is thin, and which of those gaps you can win with the authority your site has now.",
         },
         {
-            label: "Reporting Tied to Pipeline",
-            desc: "Rankings and traffic are inputs. We report on qualified inquiries and the terms producing them, because for a B2B company a hundred right visitors beat ten thousand wrong ones.",
+            label: "Reporting on inquiries",
+            desc: "We report on qualified inquiries and the search terms that produced them. Rankings and traffic are in the report too, as the steps that lead there.",
         },
     ],
-    marquee: ["TECHNICAL SEO", "CATEGORY PAGES", "B2B SEARCH", "MANUFACTURING", "LINK BUILDING", "LARGE CATALOGS"],
+    marquee: ["Technical SEO", "Category pages", "B2B search", "Manufacturing", "Link building", "Large catalogs"],
     faqs,
-    ctaHeadline: "SELLING PAST YOUR CITY LIMITS?",
-    ctaSub: "Free consultation. We'll look at your site's structure and tell you where the organic ceiling actually is.",
+    ctaHeadline: "Selling past your city limits?",
+    ctaSub: "Free consultation. We look at how your site is built and tell you how far organic search can take it.",
+    heroImage: { src: "/night-ride/hero/national-seo.jpg", position: "92% 45%" },
+    reviews: true,
 };
 
 const pageSchema = graph(
