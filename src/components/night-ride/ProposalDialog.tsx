@@ -13,10 +13,10 @@ const SERVICES = ["Website", "Local SEO", "Google Ads", "Social media ads", "Ful
  * ProposalModal (posts to /api/contact as a "Homepage Popup" proposal, honeypot, time trap,
  * lead tracking), so email subjects and the GoHighLevel mirror are unchanged.
  *
- * `hidePhone` leaves the phone field out. Set it on the homepage, where the GoHighLevel chat
- * widget has to be the only place a phone number is collected (A2P 10DLC registration).
+ * Phone is required on every lead form on the site (Josh, Nov 30 2026: leads were arriving with
+ * no number to call). /api/contact refuses a lead without one, so do not make this optional.
  */
-export default function ProposalDialog({ isOpen, onClose, source, hidePhone = false }: { isOpen: boolean; onClose: () => void; source: string; hidePhone?: boolean }) {
+export default function ProposalDialog({ isOpen, onClose, source }: { isOpen: boolean; onClose: () => void; source: string }) {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const [error, setError] = useState("");
   const openedAt = useRef(0);
@@ -60,7 +60,12 @@ export default function ProposalDialog({ isOpen, onClose, source, hidePhone = fa
     const service = val("service");
     if (!val("name") || !val("email") || !service) {
       setStatus("error");
-      setError("Please add your name, your email and what you need.");
+      setError("Please add your name, your email, your phone number and what you need.");
+      return;
+    }
+    if (val("phone").replace(/\D/g, "").length < 10) {
+      setStatus("error");
+      setError("Please enter a phone number with the area code so we can reach you.");
       return;
     }
     setStatus("sending");
@@ -73,7 +78,7 @@ export default function ProposalDialog({ isOpen, onClose, source, hidePhone = fa
           name: val("name"),
           email: val("email"),
           company: val("company"),
-          phone: hidePhone ? "" : val("phone"),
+          phone: val("phone"),
           service,
           message: val("message"),
           website_url: val("website_url"),
@@ -126,10 +131,8 @@ export default function ProposalDialog({ isOpen, onClose, source, hidePhone = fa
               <div className="nr-dialog-fields">
                 <label>Your name<input ref={first} name="name" type="text" autoComplete="name" required maxLength={100} /></label>
                 <label>Email<input name="email" type="email" autoComplete="email" required maxLength={150} /></label>
-                <label className="full">Business name <em>(optional)</em><input name="company" type="text" autoComplete="organization" maxLength={150} /></label>
-                {!hidePhone && (
-                  <label className="full">Phone <em>(optional)</em><input name="phone" type="tel" inputMode="tel" autoComplete="tel" maxLength={30} /></label>
-                )}
+                <label>Phone<input name="phone" type="tel" inputMode="tel" autoComplete="tel" required maxLength={30} /></label>
+                <label>Business name <em>(optional)</em><input name="company" type="text" autoComplete="organization" maxLength={150} /></label>
                 <label className="full">What do you need?
                   <select name="service" defaultValue="" required>
                     <option value="" disabled>Choose one</option>

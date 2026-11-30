@@ -102,5 +102,5 @@ export default function HomeEffects() {
     };
   }, []);
 
-  return <ProposalDialog isOpen={open} onClose={() => setOpen(false)} source={source} hidePhone />;
+  return <ProposalDialog isOpen={open} onClose={() => setOpen(false)} source={source} />;
 }

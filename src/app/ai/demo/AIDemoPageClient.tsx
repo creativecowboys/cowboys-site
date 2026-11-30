@@ -389,11 +389,13 @@ export default function AIDemoPageClient() {
                                         />
                                     </div>
                                     <div>
-                                        <label style={labelStyle} htmlFor="phone">Phone Number</label>
+                                        <label style={labelStyle} htmlFor="phone">Phone Number *</label>
                                         <input
                                             id="phone"
                                             name="phone"
                                             type="tel"
+                                            required
+                                            pattern="(\D*\d){10,}\D*" title="Enter a phone number with the area code"
                                             placeholder="(470) 555-0100"
                                             value={form.phone}
                                             onChange={handleChange}

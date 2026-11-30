@@ -311,6 +311,7 @@ function LeadForm({
         name="phone"
         type="tel"
         required
+        pattern="(\D*\d){10,}\D*" title="Enter a phone number with the area code"
         placeholder={content.formPlaceholders.phone}
         value={form.phone}
         onChange={handleChange}

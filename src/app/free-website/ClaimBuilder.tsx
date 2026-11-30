@@ -297,7 +297,7 @@ function ClaimForm({ sel, search, planName }: { sel: Selection; search: string; 
                 </div>
                 <div>
                     <label className={labelCls} htmlFor="claim-phone">Mobile *</label>
-                    <input id="claim-phone" name="phone" type="tel" required autoComplete="tel" placeholder="(555) 555-5555" value={form.phone} onChange={onChange} className={inputCls} />
+                    <input id="claim-phone" name="phone" type="tel" required autoComplete="tel" pattern="(\D*\d){10,}\D*" title="Enter a phone number with the area code" placeholder="(555) 555-5555" value={form.phone} onChange={onChange} className={inputCls} />
                 </div>
                 <div>
                     <label className={labelCls} htmlFor="claim-email">Email *</label>
